@@ -4,4 +4,4 @@ Database security and SQL Server. I work on **SRMS**, a secure student records m
 
 **My part** is the restricted views and information-flow control: the five views that expose only the columns each role may see, and `usp_CheckInformationFlow`, which refuses a query that would return data above the caller's clearance.
 
-- [srms-database-security](https://github.com/mohmaed1111essam-alt/srms-database-security): my part, the project report, and the README that maps the rest of the team's work.
+- [srms-database-security](https://github.com/mohamed-essam-eg/srms-database-security): my part, the project report, the GUI, and the README that maps the rest of the team's work.
